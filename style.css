@@ -1,0 +1,43 @@
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    background-color: antiquewhite;
+}
+.paragrafo{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:larger;
+    background-color: antiquewhite;
+    
+}
+
+.senhorChapeu{
+    padding: 20px;
+    width: 300px;
+    
+    
+}
+.bullzinho{
+    padding: 20px;
+    width: 300px;
+}
+.deitadinho{
+    padding: 50px;
+    width: 300px;
+}
+@media (max-widht: 412px){
+    body{
+        background-color: antiquewhite;
+    }
+}
+.paragrafo2{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+}
+.paragrafo3{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+}
+.paragrafo{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+}
